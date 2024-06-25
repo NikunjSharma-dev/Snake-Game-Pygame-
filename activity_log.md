@@ -6,3 +6,4 @@
 - `2024-06-25 12:50:51 +0530` — polish documentation notes
 - `2024-06-25 13:42:20 +0530` — refactor helper logic
 - `2024-06-25 14:01:37 +0530` — misc updates
+- `2024-06-25 15:25:18 +0530` — update todo checklist
