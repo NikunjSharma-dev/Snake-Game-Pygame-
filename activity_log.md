@@ -8,3 +8,4 @@
 - `2024-06-25 14:01:37 +0530` — misc updates
 - `2024-06-25 15:25:18 +0530` — update todo checklist
 - `2024-06-25 15:44:05 +0530` — clean up formatting
+- `2024-06-28 11:52:05 +0530` — clean up score display helper
