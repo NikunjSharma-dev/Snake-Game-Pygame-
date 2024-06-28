@@ -11,3 +11,4 @@
 - `2024-06-28 11:52:05 +0530` — clean up score display helper
 - `2024-06-28 12:29:07 +0530` — reorganize module structure
 - `2024-06-28 13:48:16 +0530` — update todo checklist
+- `2024-06-28 14:39:37 +0530` — improve error messages
