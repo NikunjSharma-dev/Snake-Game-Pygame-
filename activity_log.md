@@ -17,3 +17,4 @@
 - `2024-07-04 10:24:06 +0530` — add benchmark notes
 - `2024-07-04 10:44:14 +0530` — clean up formatting
 - `2024-07-04 12:13:45 +0530` — misc updates
+- `2024-07-04 12:21:08 +0530` — polish documentation notes
