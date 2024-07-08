@@ -18,3 +18,4 @@
 - `2024-07-04 10:44:14 +0530` — clean up formatting
 - `2024-07-04 12:13:45 +0530` — misc updates
 - `2024-07-04 12:21:08 +0530` — polish documentation notes
+- `2024-07-08 10:14:37 +0530` — adjust logging output
