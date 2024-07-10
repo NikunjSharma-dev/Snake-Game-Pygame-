@@ -23,3 +23,4 @@
 - `2024-07-10 12:43:16 +0530` — fix off-by-one bug
 - `2024-07-10 13:26:08 +0530` — simplify config handling
 - `2024-07-10 14:29:21 +0530` — tighten validation checks
+- `2024-07-10 14:43:12 +0530` — refactor helper logic
