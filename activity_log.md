@@ -20,3 +20,4 @@
 - `2024-07-04 12:21:08 +0530` — polish documentation notes
 - `2024-07-08 10:14:37 +0530` — adjust logging output
 - `2024-07-10 12:05:35 +0530` — adjust game loop tick speed
+- `2024-07-10 12:43:16 +0530` — fix off-by-one bug
