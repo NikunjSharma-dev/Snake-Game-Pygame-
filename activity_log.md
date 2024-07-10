@@ -24,3 +24,4 @@
 - `2024-07-10 13:26:08 +0530` — simplify config handling
 - `2024-07-10 14:29:21 +0530` — tighten validation checks
 - `2024-07-10 14:43:12 +0530` — refactor helper logic
+- `2024-07-10 16:03:34 +0530` — clean up score display helper
