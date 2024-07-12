@@ -27,3 +27,4 @@
 - `2024-07-10 16:03:34 +0530` — clean up score display helper
 - `2024-07-10 16:31:52 +0530` — minor cleanup
 - `2024-07-12 18:45:20 +0530` — tighten validation checks
+- `2024-07-12 19:06:44 +0530` — fix collision boundary check
