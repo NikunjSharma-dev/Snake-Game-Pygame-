@@ -31,3 +31,4 @@
 - `2024-07-12 19:51:19 +0530` — update notes
 - `2024-07-12 21:13:25 +0530` — refactor helper logic
 - `2024-07-12 22:23:44 +0530` — clean up score display helper
+- `2024-07-12 23:17:33 +0530` — fix edge case
