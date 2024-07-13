@@ -38,3 +38,4 @@
 - `2024-07-13 13:49:15 +0530` — clean up formatting
 - `2024-07-13 14:26:43 +0530` — adjust logging output
 - `2024-07-13 15:32:31 +0530` — adjust game loop tick speed
+- `2024-07-13 16:26:57 +0530` — polish documentation notes
