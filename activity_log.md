@@ -40,3 +40,4 @@
 - `2024-07-13 15:32:31 +0530` — adjust game loop tick speed
 - `2024-07-13 16:26:57 +0530` — polish documentation notes
 - `2024-07-13 17:24:06 +0530` — minor cleanup
+- `2024-07-13 18:14:14 +0530` — fix off-by-one bug
