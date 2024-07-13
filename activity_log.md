@@ -32,3 +32,4 @@
 - `2024-07-12 21:13:25 +0530` — refactor helper logic
 - `2024-07-12 22:23:44 +0530` — clean up score display helper
 - `2024-07-12 23:17:33 +0530` — fix edge case
+- `2024-07-13 11:23:27 +0530` — add benchmark notes
