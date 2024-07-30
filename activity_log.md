@@ -45,3 +45,4 @@
 - `2024-07-13 19:11:47 +0530` — reorganize module structure
 - `2024-07-17 12:08:45 +0530` — improve error messages
 - `2024-07-17 12:36:40 +0530` — misc updates
+- `2024-07-30 11:11:23 +0530` — update notes
