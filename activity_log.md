@@ -47,3 +47,4 @@
 - `2024-07-17 12:36:40 +0530` — misc updates
 - `2024-07-30 11:11:23 +0530` — update notes
 - `2024-07-30 12:19:58 +0530` — minor cleanup
+- `2024-07-31 21:16:41 +0530` — fix collision boundary check
