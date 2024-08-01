@@ -54,3 +54,4 @@
 - `2024-08-01 16:58:48 +0530` — update todo checklist
 - `2024-08-01 17:34:36 +0530` — polish documentation notes
 - `2024-08-01 18:14:23 +0530` — adjust logging output
+- `2024-08-01 18:38:17 +0530` — clean up score display helper
