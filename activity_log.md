@@ -52,3 +52,4 @@
 - `2024-08-01 15:04:13 +0530` — adjust logging output
 - `2024-08-01 15:39:00 +0530` — adjust game loop tick speed
 - `2024-08-01 16:58:48 +0530` — update todo checklist
+- `2024-08-01 17:34:36 +0530` — polish documentation notes
