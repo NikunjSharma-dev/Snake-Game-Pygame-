@@ -50,3 +50,4 @@
 - `2024-07-31 21:16:41 +0530` — fix collision boundary check
 - `2024-08-01 14:05:14 +0530` — minor cleanup
 - `2024-08-01 15:04:13 +0530` — adjust logging output
+- `2024-08-01 15:39:00 +0530` — adjust game loop tick speed
