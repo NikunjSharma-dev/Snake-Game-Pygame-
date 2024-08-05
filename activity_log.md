@@ -61,3 +61,4 @@
 - `2024-08-01 20:24:31 +0530` — fix collision boundary check
 - `2024-08-05 19:19:54 +0530` — minor cleanup
 - `2024-08-05 19:34:45 +0530` — simplify config handling
+- `2024-08-05 21:04:07 +0530` — improve error messages
