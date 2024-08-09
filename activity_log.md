@@ -64,3 +64,4 @@
 - `2024-08-05 21:04:07 +0530` — improve error messages
 - `2024-08-05 22:15:08 +0530` — clean up score display helper
 - `2024-08-09 13:17:44 +0530` — fix collision boundary check
+- `2024-08-09 13:23:43 +0530` — update todo checklist
