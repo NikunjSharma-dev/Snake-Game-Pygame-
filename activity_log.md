@@ -74,3 +74,4 @@
 - `2024-08-14 16:00:57 +0530` — minor cleanup
 - `2024-08-14 16:27:28 +0530` — clean up formatting
 - `2024-08-14 16:58:23 +0530` — adjust game loop tick speed
+- `2024-08-14 17:51:37 +0530` — update todo checklist
