@@ -67,3 +67,4 @@
 - `2024-08-09 13:23:43 +0530` — update todo checklist
 - `2024-08-09 14:43:26 +0530` — refactor helper logic
 - `2024-08-12 20:08:02 +0530` — fix collision boundary check
+- `2024-08-14 12:45:26 +0530` — adjust game loop tick speed
