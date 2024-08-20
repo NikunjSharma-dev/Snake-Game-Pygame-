@@ -77,3 +77,4 @@
 - `2024-08-14 17:51:37 +0530` — update todo checklist
 - `2024-08-14 18:38:20 +0530` — improve error messages
 - `2024-08-17 13:40:05 +0530` — fix off-by-one bug
+- `2024-08-20 20:05:20 +0530` — clean up formatting
